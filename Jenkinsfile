@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-               bat 'pipenv --python python3 sync'
+               bat 'pipenv sync'
             }
         }
         stage('Test') {
