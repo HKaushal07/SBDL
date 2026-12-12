@@ -17,7 +17,7 @@ pipeline {
 		    anyOf{ branch "master" ; branch 'release' }
 	    }
             steps {
-               bat 'zip -r sbdl.zip lib'
+               bat 'powershell Compress-Archive -Path lib -DestinationPath sbdl.zip -Force'
             }
         }
 	stage('Release') {
