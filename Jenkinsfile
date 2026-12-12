@@ -25,7 +25,8 @@ pipeline {
 	      branch 'release'
 	   }
            steps {
-              bat '''scp -o StrictHostKeyChecking=no -r sbdl.zip log4j.properties sbdl_main.py sbdl_submit.sh conf prashant@40.117.123.105:/home/prashant/sbdl--qa'''
+              bat 'echo Release Deployment skipped'
+
            }
         }
 	stage('Deploy') {
@@ -33,9 +34,8 @@ pipeline {
 	      branch 'master'
 	   }
            steps {
-               bat '''scp -o StrictHostKeyChecking=no -r sbdl.zip log4j.properties sbdl_main.py sbdl_submit.sh conf prashant@40.117.123.105:/home/prashant/sbdl-prod'''
 
-           }
+               bat 'echo Master Deployment skipped'
         }
     }
 }
