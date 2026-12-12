@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "f9b89173217e64575d96a28d4db20e08737493de5a1fbe86633b5c15c11fe783"
+            "sha256": "dc595d6ef5fa4bc03f841c1b92fd41313836be2e59a72896f229258c4865abf8"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -50,10 +50,10 @@
         },
         "py4j": {
             "hashes": [
-                "sha256:c7c26e4158defb37b0bb124933163641a2ff6e3a3913f7811b0ddbe07ed61533",
-                "sha256:f694cad19efa5bd1dee4f3e5270eb406613c974394035e5bfc4ec1aba870b879"
+                "sha256:0b6e5315bb3ada5cf62ac651d107bb2ebc02def3dee9d9548e3baac644ea8dbb",
+                "sha256:85defdfd2b2376eb3abf5ca6474b51ab7e0de341c75a02f46dc9b5976f5a5c1b"
             ],
-            "version": "==0.10.9.9"
+            "version": "==0.10.9.7"
         },
         "pygments": {
             "hashes": [
@@ -65,11 +65,11 @@
         },
         "pyspark": {
             "hashes": [
-                "sha256:e8c517948eff7088a7aa07449aa8eafa4a15a8d50319de2525a6fd26622476c6"
+                "sha256:6effc9ce98edf231f4d683fd14f7270629bf8458c628d6a2620ded4bb34f3cb9"
             ],
             "index": "pypi",
-            "markers": "python_version >= '3.11'",
-            "version": "==4.3.0"
+            "markers": "python_version >= '3.8'",
+            "version": "==3.5.5"
         },
         "pytest": {
             "hashes": [
